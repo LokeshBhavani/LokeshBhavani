@@ -33,7 +33,7 @@
 <br><br>
 
 <div align="center">
-  <a href="https://github.com/LokeshBhavani/Motor-Health-Monitor" target="_blank"><img src="./pi-tile-1.svg?v=2" width="33.33%" alt="Motor Health Monitor"></a><a href="https://github.com/LokeshBhavani/Plant-Health" target="_blank"><img src="./pi-tile-2.svg?v=2" width="33.33%" alt="Plant Health Classifier"></a><a href="https://github.com/LokeshBhavani/ESP32_CAM_Security" target="_blank"><img src="./pi-tile-3.svg?v=2" width="33.33%" alt="ESP32-CAM Security System"></a>
+  <img src="./boot-and-terminal.svg" width="100%" alt="Raspberry Pi OS Workspace">
 </div>
 
 <br>
