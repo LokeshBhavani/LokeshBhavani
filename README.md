@@ -20,7 +20,9 @@
 
 > <sub>I'm an ECE undergrad who operates closer to the hardware layer than the browser. My work sits at the intersection of **embedded firmware**, **IoT**, and **robotics** — and I'm currently leveling up into robotics (ROS2, kinematics, computer vision) as a long-term goal.</sub>
 >
-> <sub>🤖&nbsp; Building **SynthMind** — an ESP32-S3 based AI desktop companion robot with voice interaction, servo-driven facial animations, and autonomous behavior.</sub>
+> <sub>⚙️&nbsp; Built an **ESP32-S3 Motor Health Monitoring System** — real-time RPM, thermal, and 3-axis vibration telemetry for a 12V DC motor with a self-contained interactive rotor visualizer dashboard.</sub>
+>
+> <sub>🌿&nbsp; Developed a **Raspberry Pi Edge AI Plant Leaf Classifier** — a two-model computer vision pipeline (99.03% verified test accuracy across 38 classes) deployed via TFLite for real-time webcam inference.</sub>
 >
 > <sub>📷&nbsp; Built an **ESP32-CAM facial recognition boardroom security system** (Firebase + Python Cloud Functions + Telegram alerts) as freelance work.</sub>
 >
@@ -56,7 +58,7 @@
 
 <i>Software & Tools</i>
 
-<img src="https://skillicons.dev/icons?i=arduino,vscode,firebase&theme=dark" />
+<img src="https://skillicons.dev/icons?i=linux,git,vscode,firebase,opencv,tensorflow&theme=dark" />
 <img src="./cadence.png" alt="Cadence Virtuoso" height="48">
 <img src="./codesys.png" alt="CODESYS" height="48">
 
@@ -73,10 +75,15 @@
 
 ### 🚀 Pinned projects worth a look
 
-**SynthMind** — ESP32-S3 AI desktop companion robot
-- Dual-MCU architecture (ESP32-S3 for brains, ESP32-C3 for motor/servo control via TB6612FNG)
-- I2S audio in/out (INMP441 mic + MAX98357A amp), servo-driven facial expressions, RGB feedback
-- Built toward voice interaction using the Anthropic API
+**ESP32-S3 Motor Health Monitoring System** — real-time predictive maintenance & telemetry
+- Multi-sensor fusion on ESP32-S3 monitoring a 12V DC motor: KY-035 Hall effect RPM sensor, DS18B20 temperature sensor, and ADXL345 3-axis I2C accelerometer
+- Self-contained embedded web dashboard featuring a real-time rotating, shaking, color-shifting rotor visualizer, live telemetry graphs, and composite health scoring
+- Built-in client-side CSV and PDF diagnostic report export directly from the microcontroller interface
+
+**Edge AI Plant Leaf Disease Classifier** — computer vision pipeline on Raspberry Pi
+- Two-model deep learning architecture trained on 17,572 leaf images across 38 classes, achieving 99.03% verified test accuracy
+- Integrated Laplacian blur filtering and a 12% confidence threshold margin to reject blurry frames and reduce false positives
+- Quantized and deployed via TensorFlow Lite (`.tflite`) with OpenCV for real-time webcam inference on Raspberry Pi
 
 **ESP32-CAM Facial Recognition Security System** — freelance client project
 - Firebase Storage + Python Cloud Functions pipeline, Telegram alerting
