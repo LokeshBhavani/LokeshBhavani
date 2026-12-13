@@ -16,9 +16,9 @@ jobs:
       - name: Update IST clock in SVG
         run: |
           CURRENT_TIME=$(TZ='Asia/Kolkata' date '+%H:%M')
-          sed -i "s|\(id=\"pi-clock\"[^>]*>\)[0-9]\{2\}:[0-9]\{2\}|\1${CURRENT_TIME}|g" pi-tile-3.svg
+          sed -i "s|\(id=\"pi-clock\"[^>]*>\)[0-9]\{2\}:[0-9]\{2\}|\1${CURRENT_TIME}|g" boot-and-terminal.svg
       - name: Commit updated clock
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git diff --quiet || (git add pi-tile-3.svg && git commit -m "chore: update Pi taskbar clock" && git push)
+          git diff --quiet || (git add boot-and-terminal.svg && git commit -m "chore: update Pi taskbar clock" && git push)
