@@ -3,9 +3,6 @@
 </div>  
 
 <div align="center">
-  <a href="https://axtr05.github.io/portfolio" target="_blank">
-    <img src="https://img.shields.io/badge/PORTFOLIO-0D1117?style=for-the-badge&logo=vercel&logoColor=00FFFF&border=00FFFF">
-  </a>
   <a href="https://www.linkedin.com/in/bhavani-lokesh" target="_blank">
     <img src="https://img.shields.io/badge/LINKEDIN-0D1117?style=for-the-badge&logo=linkedin&logoColor=00FFFF">
   </a>
@@ -33,7 +30,7 @@
 <br><br>
 
 <div align="center">
-<img src="./boot-and-terminal.svg" alt="Raspberry Pi boot and terminal session" width="100%">
+  <a href="https://github.com/LokeshBhavani/Motor-Health-Monitor" target="_blank"><img src="./pi-tile-1.svg" width="33.33%" alt="Motor Health Monitor"></a><a href="https://github.com/LokeshBhavani/Plant-Health" target="_blank"><img src="./pi-tile-2.svg" width="33.33%" alt="Plant Health Classifier"></a><a href="https://github.com/LokeshBhavani/ESP32_CAM_Security" target="_blank"><img src="./pi-tile-3.svg" width="33.33%" alt="ESP32-CAM Security System"></a>
 </div>
 
 <br>
@@ -75,17 +72,17 @@
 
 ### 🚀 Pinned projects worth a look
 
-**ESP32-S3 Motor Health Monitoring System** — real-time predictive maintenance & telemetry
+**[ESP32-S3 Motor Health Monitoring System](https://github.com/LokeshBhavani/Motor-Health-Monitor)** — real-time predictive maintenance & telemetry
 - Multi-sensor fusion on ESP32-S3 monitoring a 12V DC motor: KY-035 Hall effect RPM sensor, DS18B20 temperature sensor, and ADXL345 3-axis I2C accelerometer
 - Self-contained embedded web dashboard featuring a real-time rotating, shaking, color-shifting rotor visualizer, live telemetry graphs, and composite health scoring
 - Built-in client-side CSV and PDF diagnostic report export directly from the microcontroller interface
 
-**Edge AI Plant Leaf Disease Classifier** — computer vision pipeline on Raspberry Pi
+**[Edge AI Plant Leaf Disease Classifier](https://github.com/LokeshBhavani/Plant-Health)** — computer vision pipeline on Raspberry Pi
 - Two-model deep learning architecture trained on 17,572 leaf images across 38 classes, achieving 99.03% verified test accuracy
 - Integrated Laplacian blur filtering and a 12% confidence threshold margin to reject blurry frames and reduce false positives
 - Quantized and deployed via TensorFlow Lite (`.tflite`) with OpenCV for real-time webcam inference on Raspberry Pi
 
-**ESP32-CAM Facial Recognition Security System** — freelance client project
+**[ESP32-CAM Facial Recognition Security System](https://github.com/LokeshBhavani/ESP32_CAM_Security)** — freelance client project
 - Firebase Storage + Python Cloud Functions pipeline, Telegram alerting
 - Solved real deployment issues: GPIO noise, buck converter voltage instability, expired Firebase rules
 
