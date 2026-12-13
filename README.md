@@ -3,6 +3,9 @@
 </div>  
 
 <div align="center">
+  <a href="https://axtr05.github.io/portfolio" target="_blank">
+    <img src="https://img.shields.io/badge/PORTFOLIO-0D1117?style=for-the-badge&logo=vercel&logoColor=00FFFF&border=00FFFF">
+  </a>
   <a href="https://www.linkedin.com/in/bhavani-lokesh" target="_blank">
     <img src="https://img.shields.io/badge/LINKEDIN-0D1117?style=for-the-badge&logo=linkedin&logoColor=00FFFF">
   </a>
